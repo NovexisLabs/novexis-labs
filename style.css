@@ -250,17 +250,12 @@ h3 {
   transform: rotate(-10deg);
 }
 
-.visual-core .monogram-nl {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: "Space Grotesk", sans-serif;
-  font-size: 76px;
-  font-weight: 700;
-  letter-spacing: -18px;
-  line-height: 1;
-  color: #ffffff;
-  transform: rotate(10deg);
+.visual-core .monogram-l {
+  position: relative;
+  z-index: 1;
+  margin-left: -3px;
+  transform: translateY(12px) scaleY(1.3);
+  transform-origin: center;
 }
 
 .visual-core .monogram-n {
