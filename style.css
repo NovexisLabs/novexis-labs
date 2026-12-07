@@ -610,9 +610,10 @@ h3 {
   color: #a77aff !important;
 }
 
+
 .footer-bottom {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
   align-items: center;
   width: 100%;
   gap: 16px;
@@ -621,8 +622,16 @@ h3 {
 }
 
 .footer-bottom p {
+  grid-column: 2;
+  text-align: center;
   color: var(--muted);
   font-size: 0.8rem;
+}
+
+.back-to-top {
+  grid-column: 3;
+  justify-self: end;
+  color: var(--muted);
 }
 
 .back-to-top {
