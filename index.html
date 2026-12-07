@@ -2,98 +2,205 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-
-  <!-- SEO Meta Tags -->
-  <meta name="description" content="PhantomStudioX personal portfolio. A website developer, passionate about responsive web design and creating clean user interfaces." />
-  <meta name="keywords" content="PhantomStudioX, website developer, portfolio, HTML, CSS, JavaScript, web developer" />
-  <meta name="author" content="Anthony" />
-
-  <!-- Open Graph (Facebook, LinkedIn) -->
-  <meta property="og:title" content="PhantomStudioX" />
-  <meta property="og:description" content="Check out PhantomStudioX website projects and contact him for collaboration." />
-  <meta property="og:image" content="https://via.placeholder.com/600x400.png?text=Anthony+Portfolio" />
-  <meta property="og:url" content="https://yourdomain.com/" />
-  <meta property="og:type" content="website" />
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="PhantomStudioX Portfolio" />
-  <meta name="twitter:description" content="Website Developer in training. Clean, responsive websites and cool features." />
-  <meta name="twitter:image" content="https://via.placeholder.com/600x400.png?text=Anthony+Portfolio" />
-
-  <title>Phantom Studio</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- Font Awesome for social icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <title>Novexis Labs | Software & Digital Solutions</title>
+  <meta name="description" content="Novexis Labs creates modern websites, digital experiences and software solutions for businesses and entrepreneurs." />
+  <meta name="keywords" content="Novexis Labs, web development, website design, landing pages, software development" />
+  <meta name="author" content="Novexis Labs" />
+  <meta name="theme-color" content="#080d1b" />
 
-  <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <meta property="og:title" content="Novexis Labs | Software & Digital Solutions" />
+  <meta property="og:description" content="Building modern digital experiences for businesses and entrepreneurs." />
+  <meta property="og:type" content="website" />
 
-  <!-- External CSS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
   <link rel="stylesheet" href="style.css" />
-
-  <!-- SweetAlert2 -->
-  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 </head>
+
 <body>
-
-  <header>
-    <img src="profile.jpg" onerror="this.src='https://via.placeholder.com/120'" alt="Profile Photo" class="avatar" />
-    <h1>Hello, I'm Phantom</h1>
-    <p>A Website Designer 👨‍💻</p>
-    <button onclick="toggleDarkMode()">Dark Mode 🌙</button>
-  </header>
-
-  <section id="about" class="hidden">
-    <h2>About Me</h2>
-    <p>
-      Hi, I'm Phantom — a passionate website developer. I enjoy creating clean, responsive websites and learning new web technologies every day. Thanks for stopping by!
-    </p>
-  </section>
-
-  <section id="portfolio" class="hidden">
-    <h2>My Projects</h2>
-    <div class="projects">
-      
-      <div class="project-card">
-        <h3>Project One</h3>
-        <p>A hair and nails website showcasing responsive design, book an appointment and more features.</p>
-        <a href="https://phantomstudiox.github.io/blind-w-beauty/" target="_blank" class="project-btn">Click here to see website</a>
-      </div>
-      
-      <div class="project-card">
-        <h3>Project Two</h3>
-        <p>A website for selling products with daily refresh and more features.</p>
-        <a href="https://phantomstudiox.github.io/tech-inventory/" target="_blank" class="project-btn">Click here to see website</a>
-      </div>
-
-      <div class="project-card">
-        <h3>Project Three</h3>
-        <p>A website for baking products with christmas theme and minor features.</p>
-        <a href="https://phantomstudiox.github.io/zariunique.sweets/index.html" target="_blank" class="project-btn">Click here to see website</a>
-      </div>
-  </section>
-
-  <section id="contact" class="hidden">
-  <h2>Contact Me</h2>
-
-  <div class="contact-socials">
-    <a href="https://www.instagram.com/phantom.studiox?igsh=ZnB6Nmp5ejVtZWs1&utm_source=qr" target="_blank">
-      <i class="fab fa-instagram"></i> Instagram
+  <nav class="navbar">
+    <a href="#home" class="brand">
+      <img src="logo.png" alt="Novexis Labs logo" />
+      <span>Novexis<span class="brand-accent"> Labs</span></span>
     </a>
-    
-    <a href="https://github.com/phantom.coded" target="_blank">
-      <i class="fab fa-github"></i> GitHub
-    </a>
-  </div>
-</section>
 
-  <footer>
-    <p>© 2025 PhantomStudioX. All rights reserved.</p>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact" class="nav-contact">Let's Talk <span>↗</span></a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">
+          <span class="status-dot"></span>
+          SOFTWARE & DIGITAL SOLUTIONS
+        </div>
+
+        <h1>
+          Turning ideas into
+          <span class="gradient-text">digital experiences.</span>
+        </h1>
+
+        <p class="hero-description">
+          Novexis Labs helps businesses and entrepreneurs build their
+          online presence through modern websites and thoughtful digital solutions.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#contact" class="button button-primary">Start a Project <span>↗</span></a>
+          <a href="#projects" class="button button-secondary">Explore Our Work</a>
+        </div>
+
+        <div class="hero-note">
+          <span>✦</span> Built with creativity, precision and purpose.
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Abstract digital technology illustration">
+        <div class="visual-glow"></div>
+        <div class="visual-ring ring-one"></div>
+        <div class="visual-ring ring-two"></div>
+        <div class="visual-core">
+          <span>N</span>
+        </div>
+        <div class="floating-card card-top">
+          <span class="card-icon">⌘</span>
+          <span>Ideas into reality</span>
+        </div>
+        <div class="floating-card card-bottom">
+          <span class="status-dot"></span>
+          <span>Building what's next</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services">
+      <div class="section-heading">
+        <span class="section-label">WHAT WE DO</span>
+        <h2>Digital solutions that move you forward.</h2>
+        <p>Practical digital services designed to help your ideas take shape.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="service-icon">⌘</div>
+          <h3>Website Development</h3>
+          <p>Responsive, modern websites that help businesses establish a professional online presence.</p>
+          <span class="service-number">01 / WEB</span>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">✳</div>
+          <h3>Landing Pages</h3>
+          <p>Focused landing pages designed to introduce your business, promote an offer or showcase a product.</p>
+          <span class="service-number">02 / DESIGN</span>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon">⌘</div>
+          <h3>Digital Experiences</h3>
+          <p>Interactive interfaces and digital projects built around usability, clarity and functionality.</p>
+          <span class="service-number">03 / DIGITAL</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="section-heading">
+        <span class="section-label">SELECTED WORK</span>
+        <h2>Projects we're building.</h2>
+        <p>A look at our software projects and experiments.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <div class="project-art arcade-art">
+            <span class="project-symbol">✦</span>
+            <span class="project-art-name">MINI ARCADE</span>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span>GAME DEVELOPMENT</span>
+              <span class="project-status">In Development</span>
+            </div>
+            <h3>Mini Arcade</h3>
+            <p>A mobile arcade experience featuring a collection of casual games, progression and customization.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-art business-art">
+            <span class="project-symbol">▦</span>
+            <span class="project-art-name">BUSINESS HUB</span>
+          </div>
+          <div class="project-info">
+            <div class="project-meta">
+              <span>BUSINESS SOFTWARE</span>
+              <span class="project-status">In Development</span>
+            </div>
+            <h3>Business Hub</h3>
+            <p>A business management application designed to bring customers, work and billing into one place.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-content">
+        <span class="section-label">ABOUT NOVEXIS LABS</span>
+        <h2>Small studio.<br /><span class="gradient-text">Big ideas.</span></h2>
+        <p>
+          Novexis Labs is an independent software and digital solutions studio
+          focused on building useful, accessible and thoughtfully designed
+          digital products.
+        </p>
+        <p>
+          From business websites to software projects, our goal is to turn
+          practical ideas into experiences people can use.
+        </p>
+      </div>
+
+      <div class="about-highlight">
+        <span class="highlight-symbol">N.</span>
+        <p>Innovation starts with an idea. We help bring it to life.</p>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="contact-panel">
+        <span class="section-label">HAVE A PROJECT IN MIND?</span>
+        <h2>Let's build something <span class="gradient-text">great.</span></h2>
+        <p>
+          Have an idea, need a website or want to discuss a project?
+          We'd love to hear what you're working on.
+        </p>
+        <a href="mailto:YOUR_EMAIL_ADDRESS" class="button button-primary">
+          Get in Touch <span>↗</span>
+        </a>
+        <span class="contact-note">Working with clients worldwide.</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="brand footer-brand">
+      <img src="logo.png" alt="" />
+      <span>Novexis<span class="brand-accent"> Labs</span></span>
+    </a>
+
+    <p>© <span id="year">2026</span> Novexis Labs. All rights reserved.</p>
+
+    <a href="#home" class="back-to-top">Back to top ↑</a>
   </footer>
 
-  <!-- External JavaScript -->
   <script src="script.js"></script>
 </body>
 </html>
