@@ -61,7 +61,10 @@ a {
 .brand img {
   width: 38px;
   height: 38px;
-  object-fit: contain;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
 }
 
 .brand-accent {
@@ -575,6 +578,10 @@ h3 {
 .footer-brand img {
   width: 38px;
   height: 38px;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
 }
 
 .footer-links {
